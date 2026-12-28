@@ -193,6 +193,15 @@ h3 {
   content: "";
 }
 
+/* Vision page: space above the button, and align the list with it */
+.numbered-list + .button {
+  margin-top: 2.5rem;
+}
+
+.page-copy .numbered-list {
+  padding-left: 0;
+}
+
 .menu-icon::before {
   top: -0.42rem;
 }
