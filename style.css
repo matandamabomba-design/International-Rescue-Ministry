@@ -1515,3 +1515,19 @@ h3 {
   font-weight: 700;             /* bold */
   text-underline-offset: 0.25em; /* moves the underline away from the letters */
 }
+/* ===== Mission page ===== */
+.numbered-list article {
+  display: grid;                      /* creates columns */
+  grid-template-columns: 2.7rem 1fr;  /* narrow for the number, the rest for text */
+  gap: 1rem;                          /* space between the columns */
+  padding-block: 1.2rem;              /* space above and below each item */
+  border-bottom: 1px solid var(--line); /* thin dividing line */
+}
+
+.page-copy h2:first-child {
+  margin-top: 0;                      /* no extra gap above the first title */
+}
+
+.page-copy p + .numbered-list {
+  margin-top: 2.5rem;                 /* space between the statement and the list */
+}
