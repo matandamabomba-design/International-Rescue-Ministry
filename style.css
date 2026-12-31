@@ -1478,3 +1478,40 @@ h3 {
     grid-column: auto;
   }
 }
+/* ===== 2027 theme banner ===== */
+.theme-banner {
+  background: var(--gold);      /* reuses the gold defined in :root */
+  color: var(--navy);           /* dark text on gold is easy to read */
+  text-align: center;           /* centres the text */
+}
+
+.theme-banner p {
+  display: flex;                /* puts label, theme and link in a row */
+  flex-wrap: wrap;              /* lets them move to new lines on phones */
+  justify-content: center;      /* centres the row horizontally */
+  align-items: center;          /* lines them up vertically */
+  column-gap: 1.25rem;          /* space between items side by side */
+  padding-block: 0.5rem;        /* space above and below */
+}
+
+.theme-banner span {
+  font-size: 0.72rem;           /* small text (rem is relative to the base size) */
+  font-weight: 700;             /* bold */
+  letter-spacing: 0.14em;       /* space between letters */
+  text-transform: uppercase;    /* shows capitals without retyping the text */
+}
+
+.theme-banner strong {
+  font-family: var(--serif);    /* your heading font */
+  font-size: clamp(1.15rem, 3vw, 1.5rem); /* minimum, preferred, maximum */
+  font-weight: 600;             /* semi-bold */
+}
+
+.theme-banner a {
+  display: inline-flex;         /* allows a height and centred text */
+  min-height: 44px;             /* easy to tap with a finger */
+  align-items: center;          /* centres the link text in that height */
+  font-size: 0.8rem;            /* slightly small */
+  font-weight: 700;             /* bold */
+  text-underline-offset: 0.25em; /* moves the underline away from the letters */
+}
