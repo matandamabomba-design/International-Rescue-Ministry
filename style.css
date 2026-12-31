@@ -1531,14 +1531,6 @@ h3 {
 .page-copy p + .numbered-list {
   margin-top: 2.5rem;                 /* space between the statement and the list */
 }
-/* ===== Flag and logo bar ===== */
-.identity-bar {
-  display: flex;                  /* images in a row */
-  justify-content: space-between; /* flag left, logo right */
-  align-items: center;            /* line them up vertically */
-  padding-top: 0.75rem;           /* space above */
-}
-
 .identity-bar img {
   width: auto;                    /* keeps proportions */
   height: clamp(56px, 9vw, 84px); /* smallest, preferred, largest */
